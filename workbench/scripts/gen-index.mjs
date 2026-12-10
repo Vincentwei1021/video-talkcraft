@@ -49,13 +49,15 @@ export const TPL_MODULES: Record<string, TplModule> = {
 // —— 素材清单：扫描 public/（口播工程素材经符号链接接入；cardpreviews/cardthumbs 是画廊资产、sfx 单列）——
 // 曾是手写清单（写死示例工程的 creator-*.mp4 / shots/github.png），换工程后素材库全 404（独立评审 P1）
 const publicDir = join(wb, "public");
-// 画廊 MP4 单独发布，有本地文件时才挂到工作台的预览路径。
+// 画廊 MP4 是可选素材；没有权限创建软链（例如 Windows）也不能阻断工作台。
 const galleryMedia = join(wb, "..", "gallery", "media");
-if (statSync(galleryMedia, { throwIfNoEntry: false })?.isDirectory()) {
-  try {
+try {
+  if (statSync(galleryMedia, { throwIfNoEntry: false })?.isDirectory()) {
     symlinkSync(relative(publicDir, galleryMedia), join(publicDir, "cardpreviews"), "dir");
-  } catch (error) {
-    if (error.code !== "EEXIST") throw error;
+  }
+} catch (error) {
+  if (error.code !== "EEXIST") {
+    console.warn(`[gen-index] 可选的卡片视频预览不可用：${error.message}`);
   }
 }
 const KIND = {
