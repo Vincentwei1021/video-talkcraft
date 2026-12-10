@@ -142,7 +142,7 @@ ln -s "$(pwd)" ~/.codex/skills/video-talkcraft    # Codex
 
 環境（必要に応じてエージェントがセットアップします）：
 
-- Node 18+（Remotion のレンダリング。動画ごとのプロジェクトの中で `npm install`）
+- Node 18+（Remotion のレンダリング用。リポジトリのルートで `bash runtime/check-runtime.sh` を実行して共有依存関係をインストールし、動画ごとのプロジェクトでは `npm install` を実行しない）
 - Python 3.10+
   - ローカルの CPU でタイムスタンプを揃える場合：`pip install zhconv pypinyin sherpa-onnx soundfile numpy`
     （767 MB の FireRedASR2-CTC のモデルを一度だけダウンロードします。または `--backend whisper` を使います）

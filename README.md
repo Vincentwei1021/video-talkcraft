@@ -132,7 +132,7 @@ ln -s "$(pwd)" ~/.codex/skills/video-talkcraft    # Codex
 
 环境（agent 会按需自行配置）：
 
-- Node 18+（Remotion 渲染；单片工程内 `npm install`）
+- Node 18+（Remotion 渲染；从仓库根目录运行 `bash runtime/check-runtime.sh` 安装共享依赖，不在单片工程里跑 `npm install`）
 - Python 3.10+
   - 本机 CPU 时间戳对齐：`pip install zhconv pypinyin sherpa-onnx soundfile numpy`
     （首次使用下载一次 767MB 的 FireRedASR2-CTC 模型，地址见

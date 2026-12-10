@@ -147,7 +147,7 @@ ln -s "$(pwd)" ~/.codex/skills/video-talkcraft    # Codex
 
 Environment (the agent will set this up as needed):
 
-- Node 18+ (Remotion render; `npm install` inside the per-video project)
+- Node 18+ (for Remotion rendering; run `bash runtime/check-runtime.sh` from the repository root to install shared dependencies; do not run `npm install` in individual video projects)
 - Python 3.10+
   - For local CPU timestamp alignment: `pip install zhconv pypinyin sherpa-onnx soundfile numpy`
     (downloads 767 MB FireRedASR2-CTC model once; or use `--backend whisper`)

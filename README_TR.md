@@ -111,7 +111,7 @@ ln -s "$(pwd)" ~/.codex/skills/video-talkcraft    # Codex
 
 Ortam gereksinimleri (ajan gerektiğinde bunları kendisi kuracaktır):
 
-- Node 18+ (Remotion render; her video projesi içinde `npm install`)
+- Node 18+ (Remotion ile video oluşturmak için). Paylaşılan bağımlılıkları kurmak için depo kök dizininde `bash runtime/check-runtime.sh` komutunu çalıştırın; video projelerinin içinde `npm install` çalıştırmayın.
 - Python 3.10+
   - Yerel CPU zaman damgası hizalaması için: `pip install zhconv pypinyin sherpa-onnx soundfile numpy`
     (767 MB FireRedASR2-CTC modelini bir kez indirir; veya `--backend whisper` kullanın)
@@ -258,10 +258,8 @@ Sponsorluk tamamen isteğe bağlıdır. Yıldızlar, geri bildirimler ve paylaş
 
 ## 💬 WeChat topluluğu
 
-Yapay zekâ uygulamaları, kodlama ve video üretimi üzerine sohbet etmek için “Vincent 的 AI 交流群 5” grubuna katılın.
+Yapay zekâ uygulamaları, kodlama ve video üretimi üzerine sohbet etmek için Vincent'ın WeChat topluluğuna katılın.
 
-<a href="assets/wechat-group.png?v=5"><img src="assets/wechat-group.png?v=5" alt="Vincent'ın AI WeChat topluluğu QR kodu" width="400"></a>
+[Güncel QR kodunu İngilizce README'nin WeChat bölümünde bulabilirsiniz](README_EN.md#wechat-community). Katılmak için kodu WeChat ile tarayın. Telefonda görseli kaydedip WeChat'in Tara özelliğiyle albümünüzden seçebilirsiniz.
 
-Katılmak için WeChat ile tarayın. Telefonda görseli kaydedin, ardından WeChat'in Tara özelliğini açıp albümünüzden seçin.
-
-Bu QR kod, WeChat bildirimine bağlı olarak **2026-12-02** tarihine kadar geçerlidir. Süresi dolduysa güncel katılım yolu için [X üzerinden Vincent ile iletişime geçin](https://x.com/VincentWei93).
+Kodun süresi dolduysa güncel katılım bilgileri için [X üzerinden Vincent ile iletişime geçin](https://x.com/VincentWei93).
