@@ -258,10 +258,10 @@ Sponsorluk tamamen isteğe bağlıdır. Yıldızlar, geri bildirimler ve paylaş
 
 ## 💬 WeChat topluluğu
 
-Yapay zekâ uygulamaları, kodlama ve video üretimi üzerine sohbet etmek için “Vincent 的 AI 交流群 5” grubuna katılın.
+Yapay zekâ uygulamaları, kodlama ve video üretimi üzerine sohbet etmek için “Vincent 的 AI 交流群 10” grubuna katılın.
 
-<a href="assets/wechat-group.png?v=5"><img src="assets/wechat-group.png?v=5" alt="Vincent'ın AI WeChat topluluğu QR kodu" width="400"></a>
+<a href="assets/wechat-group.png?v=10"><img src="assets/wechat-group.png?v=10" alt="Vincent'ın AI WeChat topluluğu QR kodu" width="400"></a>
 
 Katılmak için WeChat ile tarayın. Telefonda görseli kaydedin, ardından WeChat'in Tara özelliğini açıp albümünüzden seçin.
 
-Bu QR kod, WeChat bildirimine bağlı olarak **2026-12-02** tarihine kadar geçerlidir. Süresi dolduysa güncel katılım yolu için [X üzerinden Vincent ile iletişime geçin](https://x.com/VincentWei93).
+Bu QR kod, WeChat bildirimine bağlı olarak **2026-12-21** tarihine kadar geçerlidir. Süresi dolduysa güncel katılım yolu için [X üzerinden Vincent ile iletişime geçin](https://x.com/VincentWei93).
