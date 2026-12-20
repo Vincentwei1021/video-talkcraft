@@ -258,9 +258,9 @@ Sponsorluk tamamen isteğe bağlıdır. Yıldızlar, geri bildirimler ve paylaş
 
 ## 💬 WeChat topluluğu
 
-Yapay zekâ uygulamaları, kodlama ve video üretimi üzerine sohbet etmek için “Vincent 的 AI 交流群 7” grubuna katılın.
+Yapay zekâ uygulamaları, kodlama ve video üretimi üzerine sohbet etmek için “Vincent 的 AI 交流群 4” grubuna katılın.
 
-<a href="assets/wechat-group.png?v=7-20261220"><img src="assets/wechat-group.png?v=7-20261220" alt="Vincent'ın AI WeChat topluluğu QR kodu" width="400"></a>
+<a href="assets/wechat-group.png?v=4-20261220"><img src="assets/wechat-group.png?v=4-20261220" alt="Vincent'ın AI WeChat topluluğu QR kodu" width="400"></a>
 
 Katılmak için WeChat ile tarayın. Telefonda görseli kaydedin, ardından WeChat'in Tara özelliğini açıp albümünüzden seçin.
 
